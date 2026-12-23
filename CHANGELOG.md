@@ -1,6 +1,11 @@
 # Histórico
 
-## 2.0
+## Europeia 1.0
+
+- Primeira tradução para a versão europeia (PAL, SLES-54875), com os mesmos textos e correções da 2.0 americana.
+- Pacote separado, com aplicador próprio que só aceita a ISO europeia original.
+
+## Americana 2.0
 
 - **Acentos nos diálogos:** ã, õ, ç, é, í, ó e os demais agora aparecem no texto do jogo. A 1.0 era sem acentos.
 - **Mensagens de batalha** reescritas, com concordância e termos padronizados.
@@ -10,7 +15,7 @@
 - **Correções da 1.0:** lista de batalhas desalinhada, "OBTIDAS" cortado, DERROTA, VITÓRIA e FALHOU fora do lugar.
 - Nomes japoneses com a vogal longa (Hanzō, Fūma) e nomes que tinham sobrado em inglês.
 
-## 1.0
+## Americana 1.0
 
 - Pacote xdelta para a ISO americana SLUS-21662 identificada no README.
 - Mantém a tradução e os termos revisados das versões anteriores.
