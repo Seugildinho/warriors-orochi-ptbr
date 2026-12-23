@@ -1,5 +1,15 @@
 # Histórico
 
+## 2.0
+
+- **Acentos nos diálogos:** ã, õ, ç, é, í, ó e os demais agora aparecem no texto do jogo. A 1.0 era sem acentos.
+- **Mensagens de batalha** reescritas, com concordância e termos padronizados.
+- **Narrações** entre as fases: as 249 linhas foram refeitas.
+- **Tutorial em português:** as 6 páginas, que na 1.0 continuavam em inglês.
+- **Imagens com texto:** nomes das batalhas, tela de cenário, dificuldade, avisos de combate, menu de pausa e opções.
+- **Correções da 1.0:** lista de batalhas desalinhada, "OBTIDAS" cortado, DERROTA, VITÓRIA e FALHOU fora do lugar.
+- Nomes japoneses com a vogal longa (Hanzō, Fūma) e nomes que tinham sobrado em inglês.
+
 ## 1.0
 
 - Pacote xdelta para a ISO americana SLUS-21662 identificada no README.

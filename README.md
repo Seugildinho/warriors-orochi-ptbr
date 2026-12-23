@@ -1,140 +1,131 @@
-# Warriors Orochi — Tradução PT-BR 1.0 (PS2)
+<div align="center">
 
-**[Baixar o pacote completo PT-BR 1.0](https://github.com/Seugildinho/warriors-orochi-ptbr/releases/download/v1.0/Warriors_Orochi_PTBR_v1.0.zip)**
+<img src="imagens/capa.jpg" alt="Warriors Orochi: tradução em português do Brasil, versão 2.0 para PlayStation 2" width="100%">
 
-[Página da Release e arquivos de download](https://github.com/Seugildinho/warriors-orochi-ptbr/releases/tag/v1.0)
+<br><br>
 
-Baixe o ZIP da Release e extraia tudo para aplicar a tradução. O botão
-**Code → Download ZIP** baixa apenas a documentação deste repositório.
-Os caminhos dos aplicadores, do patch e da pasta `ferramentas` citados abaixo
-se referem ao conteúdo do pacote completo da Release.
+[![Baixar a tradução 2.0](https://img.shields.io/badge/BAIXAR%20A%20TRADU%C3%87%C3%83O-vers%C3%A3o%202.0-6f42c1?style=for-the-badge)](https://github.com/Seugildinho/warriors-orochi-ptbr/releases/download/v2.0/Warriors_Orochi_PTBR_v2.0.zip)
 
-SHA-256 do pacote ZIP: `618ef628a5e5142168e341c23bb1c7ca27797fdab7f7cc6589fe25b37055df83`.
+[![Downloads](https://img.shields.io/github/downloads/Seugildinho/warriors-orochi-ptbr/total?style=flat-square&label=downloads&color=6f42c1)](https://github.com/Seugildinho/warriors-orochi-ptbr/releases)
+![Jogo: USA, SLUS-21662](https://img.shields.io/badge/jogo-USA%20SLUS--21662-444?style=flat-square)
+![Aplicador para Windows](https://img.shields.io/badge/aplicador-Windows%20x64-444?style=flat-square)
 
-Patch de tradução em português brasileiro para **Warriors Orochi (USA)** de PlayStation 2.
-O pacote contém o patch, um aplicador para Windows e instruções. A ISO do jogo não acompanha o projeto.
+[**Como aplicar**](#como-aplicar) · [**Novidades da 2.0**](#novidades-da-20) · [**O que falta**](#o-que-falta) · [**Problemas comuns**](#problemas-comuns) · [**Créditos**](#créditos)
 
-## Tradução por IA e créditos
+</div>
 
-**Esta tradução foi feita com inteligência artificial**, com acompanhamento e testes de Seugildinho.
+Diálogos, narrações, tutorial, menus, armas e mensagens de batalha de **Warriors Orochi** em português, agora com acentos.
 
-- **Seugildinho:** responsável pelo projeto, definição das prioridades, testes e feedback.
-- **Codex (OpenAI): contribuinte de IA** na tradução, revisão e adaptação dos textos, desenvolvimento das ferramentas, ajustes de formatação, montagem da ISO e criação do patch.
-- **Argos Translate:** modelo de tradução inglês → português brasileiro usado localmente para gerar a base dos diálogos.
+<table>
+<tr>
+<td width="50%"><img src="imagens/batalha.jpg" alt="Batalha: Zhao Yun diz Não há tempo a perder!"></td>
+<td width="50%"><img src="imagens/dialogo.jpg" alt="Diálogo de Magoichi Saika: O castelo está sob pesada guarda."></td>
+</tr>
+<tr>
+<td><img src="imagens/cenario.jpg" alt="Tela Selecionar cenário com a Batalha do Território de Wu"></td>
+<td><img src="imagens/tutorial.jpg" alt="Página do tutorial sobre o Tipo Força"></td>
+</tr>
+<tr>
+<td><img src="imagens/armas.jpg" alt="Tela de armas com a Lança do Dragão e seus atributos"></td>
+<td><img src="imagens/mapa.jpg" alt="Menu de preparação da batalha com o mapa"></td>
+</tr>
+</table>
 
-A participação de IA não substitui a revisão humana. Ainda podem existir traduções literais, erros de contexto e trechos que precisem de revisão.
+<sub>Imagens da versão 2.0 rodando no PCSX2.</sub>
 
-## Qual versão do jogo usar
+## Como aplicar
 
-Use uma cópia da sua **ISO americana original, sem modificações**:
+Você precisa da **sua própria ISO americana original**. O jogo não vem no pacote.
 
-| Identificação | Valor obrigatório |
+1. **[Baixe o pacote da versão 2.0](https://github.com/Seugildinho/warriors-orochi-ptbr/releases/download/v2.0/Warriors_Orochi_PTBR_v2.0.zip)** e extraia tudo em uma pasta com pelo menos 3 GB livres.
+2. Abra **`APLICAR_PATCH.cmd`** e escolha a sua ISO. Se preferir, arraste a ISO para cima desse arquivo.
+3. Espere aparecer **CONCLUÍDO** e abra a ISO nova no PCSX2 ou no carregador que você já usa.
+
+O aplicador confere a ISO antes e depois, cria um arquivo novo e não altera o original.
+
+> [!IMPORTANT]
+> **Já usa a 1.0?** Aplique a 2.0 na ISO **original**, não na ISO já traduzida.
+> Os saves do memory card continuam valendo. Save states feitos na 1.0 podem mostrar textos antigos.
+
+> [!NOTE]
+> O botão verde **Code → Download ZIP** desta página baixa só a documentação. Use o link acima.
+
+### Qual ISO serve
+
+| | |
 | --- | --- |
-| Jogo | Warriors Orochi |
-| Plataforma | PlayStation 2 |
-| Região | USA / NTSC-U |
-| Código | **SLUS-21662** (executável `SLUS_216.62`) |
-| Tamanho original | **2.677.604.352 bytes** |
-| SHA-256 original | `1c7a1ee34b56612593625ad327f38e3b955c850320b13cfaecada326f86df85e` |
+| Região e código | USA / NTSC-U, **SLUS-21662** |
+| Tamanho | 2.677.604.352 bytes |
+| SHA-256 | `1c7a1ee34b56612593625ad327f38e3b955c850320b13cfaecada326f86df85e` |
 
-**O SHA-256 é a identificação decisiva.** O nome do arquivo pode ser diferente.
-Não aplique sobre uma das Betas, sobre a ISO já traduzida, sobre outra região,
-Warriors Orochi 2 ou uma imagem reconstruída com hash diferente.
-Se tiver CHD, CSO ou um arquivo compactado, primeiro obtenha a ISO original correspondente;
-a ISO resultante precisa ter o tamanho e o SHA-256 acima.
+O nome do arquivo não importa; o SHA-256 precisa ser esse. CHD e CSO devem ser convertidos para ISO antes.
+A versão europeia e o Warriors Orochi 2 não são compatíveis com este patch.
 
-## Como aplicar no Windows
+<details>
+<summary><b>Aplicar no Linux, no macOS ou pela linha de comando</b></summary>
 
-1. Baixe o pacote completo da versão **1.0** e use **Extrair tudo** no ZIP.
-2. Deixe a pasta em um local com permissão de escrita e pelo menos **3 GB livres**, além do espaço da ISO original.
-3. Abra **`APLICAR_PATCH.cmd`** e selecione sua ISO original. Também pode arrastar a ISO sobre esse arquivo.
-4. Aguarde a verificação da origem, a aplicação e a verificação final. Não feche a janela durante o processo.
-5. Quando aparecer **CONCLUÍDO**, abra a nova ISO no PCSX2 ou no carregador que você já usa.
+<br>
 
-Saída criada na pasta do patch:
-
-```text
-Warriors Orochi (USA) (PT-BR - Versao 1.0).iso
-```
-
-A origem permanece intacta. O aplicador recusa uma ISO incompatível e não sobrescreve
-arquivos existentes. Não é necessário instalar Python, usar administrador ou instalar o xdelta:
-o executável oficial **xdelta 3.2.2 para Windows x64** está incluído.
-Em outro sistema ou arquitetura, use a ferramenta correspondente pelo método manual abaixo.
-
-### PowerShell com caminhos personalizados
-
-Na pasta extraída:
-
-```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\APLICAR_PATCH.ps1 -IsoOriginal "D:\Jogos\Warriors Orochi (USA).iso" -IsoSaida "D:\Jogos\Warriors Orochi PTBR 1.0.iso"
-```
-
-## Aplicação manual com xdelta
-
-Use o xdelta oficial. A versão **3.2.2** é a usada e testada neste pacote:
-[downloads oficiais](https://github.com/jmacd/xdelta/releases/tag/v3.2.2).
-No Windows, execute na pasta extraída:
-
-```powershell
-.\ferramentas\xdelta3.exe -d -D -R -s "Warriors Orochi (USA).iso" "Warriors_Orochi_USA_PTBR_v1.0.xdelta" "Warriors Orochi PTBR 1.0.iso"
-```
-
-No Linux/macOS, usando o executável adequado:
+Use o [xdelta 3.2.2](https://github.com/jmacd/xdelta/releases/tag/v3.2.2) dentro da pasta extraída:
 
 ```sh
-xdelta3 -d -D -R -s "Warriors Orochi (USA).iso" "Warriors_Orochi_USA_PTBR_v1.0.xdelta" "Warriors Orochi PTBR 1.0.iso"
+xdelta3 -d -D -R -s "Warriors Orochi (USA).iso" "Warriors_Orochi_USA_PTBR_v2.0.xdelta" "Warriors Orochi PTBR 2.0.iso"
 ```
 
-No método manual, confira os hashes da origem e da saída por sua conta.
-Para conferir no Windows:
+No Windows, com caminhos escolhidos por você:
 
 ```powershell
-Get-FileHash -LiteralPath "Warriors Orochi (USA).iso" -Algorithm SHA256
-Get-FileHash -LiteralPath "Warriors Orochi PTBR 1.0.iso" -Algorithm SHA256
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\APLICAR_PATCH.ps1 -IsoOriginal "D:\Jogos\Warriors Orochi (USA).iso" -IsoSaida "D:\Jogos\Warriors Orochi PTBR 2.0.iso"
 ```
 
-## Resultado esperado
+A ISO traduzida deve ter **2.677.610.496 bytes** e este SHA-256:
 
-| Verificação | ISO traduzida 1.0 |
-| --- | --- |
-| Tamanho | **2.677.612.544 bytes** |
-| SHA-256 | `6bfa57c7e29bb3a7ee613e7102606a947f12ea5f39500d55f44049a01c8744a9` |
+```text
+254f1b039d7918c9330652bcc7146843bde458ea4674fdd8d567a5e1399f3a41
+```
 
-Com esse hash, a aplicação recriou exatamente a versão 1.0.
-Os hashes do patch e da ferramenta estão em `manifesto.json` e `SHA256SUMS.txt`.
+Os outros hashes estão em [`manifesto.json`](manifesto.json), e os testes do pacote em [`VALIDACAO.md`](VALIDACAO.md).
 
-## Conteúdo e estado da tradução
+</details>
 
-- Diálogos, legendas de cenas e textos de batalha em português.
-- Nomes de armas, habilidades, efeitos, requisitos e diversos menus traduzidos.
-- Termos como Abate, Clarão, Dreno, Clones e Rapidez padronizados.
-- Fontes anteriores à Beta 0.6 restauradas, com ajustes de margens e encaixe.
-- 24.251 ocorrências de texto alteradas e 443 rótulos de imagens traduzidos.
+## Novidades da 2.0
 
-As vozes continuam em inglês. Os textos que usam a fonte original do jogo são
-inseridos sem acentos; rótulos traduzidos em imagens podem ter acentos.
-Ainda pode haver texto em inglês, traduções literais e ajustes de contexto ou espaço a revisar.
-A numeração **1.0** identifica esta entrega; a revisão integral de todos os diálogos
-e fases ainda não foi concluída. Esta edição não recebeu um novo teste completo no emulador
-nem foi validada em um PS2 físico. Isso é separado do teste de integridade do patch.
+| | 1.0 | 2.0 |
+| --- | --- | --- |
+| Diálogos | Sem acentos | Com ã, õ, ç, é, í, ó e os demais |
+| Mensagens de batalha | Tradução automática revisada | Reescritas, com concordância |
+| Narrações entre as fases | Tradução automática revisada | 249 linhas refeitas |
+| Tutorial | Em inglês | 6 páginas em português |
+| Nomes das batalhas e tela de cenário | Parte em inglês, lista desalinhada | Traduzidos e alinhados |
+| Pausa e avisos de combate | Alguns cortados ou fora do lugar | Redesenhados |
+
+O histórico completo está no [`CHANGELOG.md`](CHANGELOG.md).
+
+## O que falta
+
+- **Continua em inglês:** as vozes, os ícones PWR/SPD/TEC, "K.O. COUNT", "Combo!" e o cartão "STORY MODE", que faz parte de um vídeo.
+- **Falas dos personagens:** boa parte ainda é a tradução automática revisada da 1.0 e pode soar literal.
+- **Testes:** a 2.0 foi percorrida no PCSX2 do menu até o começo de uma batalha. O jogo inteiro ainda não foi jogado nesta versão, nem em um PS2 real.
+
+Achou um texto errado, cortado ou em inglês? **[Abra uma issue](https://github.com/Seugildinho/warriors-orochi-ptbr/issues/new)** com uma captura da tela, a fase e o personagem.
 
 ## Problemas comuns
 
-- **ISO incompatível / SHA-256 diferente:** confira região, código, tamanho e hash.
-  Renomear o arquivo não muda sua versão. Não force a aplicação.
-- **Arquivo de saída já existe:** escolha outro nome pelo PowerShell ou mova sua cópia anterior.
-- **Patch ou ferramenta corrompido:** baixe e extraia novamente o pacote completo.
-- **Sem espaço / acesso negado:** use uma pasta gravável com pelo menos 3 GB livres.
-- **Texto errado ou cortado no jogo:** abra uma issue com captura, personagem,
-  fase e caminho do menu. Informe que está usando a versão 1.0.
+| Mensagem | O que fazer |
+| --- | --- |
+| **ISO incompatível** | Sua ISO é de outra região, já foi modificada ou está em outro formato. Confira o tamanho e o SHA-256 acima. |
+| **O arquivo de saída já existe** | Mova ou renomeie a ISO traduzida que está na pasta e tente de novo. |
+| **Patch ou ferramenta corrompido** | Baixe e extraia o pacote outra vez, com todos os arquivos juntos. |
+| **Sem espaço ou acesso negado** | Use uma pasta sua, fora de *Arquivos de Programas*, com 3 GB livres. |
 
-## Ferramenta incluída
+## Créditos
 
-Xdelta 3.2.2, Copyright Joshua MacDonald, sem alterações no executável.
-Projeto e fontes: [jmacd/xdelta](https://github.com/jmacd/xdelta/tree/v3.2.2).
-Licença Apache 2.0 em `ferramentas/LICENSE-xdelta.txt`.
-Detalhes de procedência em `ferramentas/ORIGEM.md`.
+**Tradução feita com inteligência artificial**, com direção e testes de Seugildinho.
 
-Este é um projeto de tradução de fã. O pacote não inclui o jogo, BIOS ou saves.
-O jogo e seus elementos pertencem aos respectivos titulares.
+- **Seugildinho:** projeto, prioridades, testes e feedback.
+- **Claude (Anthropic):** IA da versão 2.0. Acentos, textos refeitos, tutorial, imagens e montagem.
+- **Codex (OpenAI):** IA da versão 1.0. Tradução, revisão, ferramentas e patch.
+- **Argos Translate:** base inglês → português dos diálogos.
+- **[xdelta](https://github.com/jmacd/xdelta)**, de Joshua MacDonald: ferramenta de patch incluída no pacote, sob licença Apache 2.0.
+
+Projeto de fã, não oficial. O pacote não inclui o jogo, BIOS ou saves. Warriors Orochi e seus elementos pertencem aos respectivos titulares.
