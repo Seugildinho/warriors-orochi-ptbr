@@ -11,11 +11,17 @@
 ![Jogo: SLUS-21662 e SLES-54875](https://img.shields.io/badge/jogo-SLUS--21662%20%7C%20SLES--54875-444?style=flat-square)
 ![Aplicador para Windows](https://img.shields.io/badge/aplicador-Windows%20x64-444?style=flat-square)
 
-[**Como aplicar**](#como-aplicar) · [**Novidades da 2.0**](#novidades-da-20) · [**O que falta**](#o-que-falta) · [**Problemas comuns**](#problemas-comuns) · [**Créditos**](#créditos)
+[**Trailer**](https://youtu.be/MTg6pGP-diA) · [**Como aplicar**](#como-aplicar) · [**Novidades da 2.0**](#novidades-da-20) · [**O que falta**](#o-que-falta) · [**Problemas comuns**](#problemas-comuns) · [**Créditos**](#créditos)
 
 </div>
 
 Diálogos, narrações, tutorial, menus, armas e mensagens de batalha de **Warriors Orochi** em português, com acentos, para as versões americana e europeia do jogo.
+
+<p align="center">
+<a href="https://youtu.be/MTg6pGP-diA"><img src="imagens/trailer.jpg" alt="Assistir ao trailer da tradução no YouTube" width="720"></a>
+<br>
+<b><a href="https://youtu.be/MTg6pGP-diA">▶ Assista ao trailer no YouTube</a></b> (1min28)
+</p>
 
 <table>
 <tr>
