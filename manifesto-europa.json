@@ -1,6 +1,6 @@
 {
   "project": "Warriors Orochi PT-BR",
-  "version": "1.0",
+  "version": "1.1",
   "platform": "PlayStation 2",
   "region": "Europa / PAL",
   "serial": "SLES-54875",
@@ -10,15 +10,15 @@
     "sha256": "cf6de775b7976e480b86c962c47cc8d0d37cff822d22798ccfd8900ab43eaaeb"
   },
   "target": {
-    "file": "Warriors Orochi (Europe) (PT-BR - Versao 1.0).iso",
+    "file": "Warriors Orochi (Europe) (PT-BR - Versao 1.1).iso",
     "bytes": 1864767488,
-    "sha256": "627143bc6094f103ae11aba92479e739fae59bf0f9dab12a3cec9dcffb8ff48e"
+    "sha256": "d9d1f9bec8e1477d3979ae70f115fe8315a905577df7e334f83472b7602b0e82"
   },
   "patch": {
-    "file": "Warriors_Orochi_EUROPA_PTBR_v1.0.xdelta",
+    "file": "Warriors_Orochi_EUROPA_PTBR_v1.1.xdelta",
     "format": "VCDIFF / xdelta",
-    "bytes": 1099281,
-    "sha256": "52a7cc5e8d6174eb0da08c67b95945feab2061ac8a7c291acc3d1206a4a8277a"
+    "bytes": 1128850,
+    "sha256": "e6a184166a27d3ae94da27ccd1035984959eefa6d618c10df42968aac1f1a942"
   },
   "tool": {
     "file": "ferramentas/xdelta3.exe",

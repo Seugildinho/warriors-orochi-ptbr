@@ -1,5 +1,13 @@
 # Histórico
 
+## Americana 2.1 e europeia 1.1
+
+- **Telas mais legíveis:** os rótulos da tela de status, SALVAR, SIM, NÃO, FÁCIL, DIFÍCIL e outros saíam apagados e agora têm o brilho do original.
+- **Imagens que ainda estavam em inglês:** as etiquetas "Base perdida" e "Debandada", as faixas "Derrota", "Exército Aliado", "Exército de Orochi" e "Vitorioso", e o grupo "Outros" na escolha de personagem.
+- **Fusão de armas:** "Aumentar ataque" cobria o preço e agora é "Mais ataque". O aviso "Escolha o arquivo para sobrescrever" falava do espaço da arma e foi corrigido.
+- **Nomes de arma:** oito eram longos demais e passavam por cima dos atributos na lista. Foram encurtados.
+- **Concordância:** corrigida uma fala sobre a Yue Ying em Hasedō.
+
 ## Europeia 1.0
 
 - Primeira tradução para a versão europeia (PAL, SLES-54875), com os mesmos textos e correções da 2.0 americana.

@@ -1,6 +1,6 @@
 {
   "project": "Warriors Orochi PT-BR",
-  "version": "2.0",
+  "version": "2.1",
   "platform": "PlayStation 2",
   "region": "USA / NTSC-U",
   "serial": "SLUS-21662",
@@ -10,15 +10,15 @@
     "sha256": "1c7a1ee34b56612593625ad327f38e3b955c850320b13cfaecada326f86df85e"
   },
   "target": {
-    "file": "Warriors Orochi (USA) (PT-BR - Versao 2.0).iso",
+    "file": "Warriors Orochi (USA) (PT-BR - Versao 2.1).iso",
     "bytes": 2677610496,
-    "sha256": "254f1b039d7918c9330652bcc7146843bde458ea4674fdd8d567a5e1399f3a41"
+    "sha256": "4079cf2e5339d5503b7a19e734b0cd3e859cb0f528857fd7bda10f11d4bc5dc1"
   },
   "patch": {
-    "file": "Warriors_Orochi_USA_PTBR_v2.0.xdelta",
+    "file": "Warriors_Orochi_USA_PTBR_v2.1.xdelta",
     "format": "VCDIFF / xdelta",
-    "bytes": 1137802,
-    "sha256": "c12f6b68dfdf46080e92aef23dfac12fb98cb67e12e303dd212b5ebd4a69f80f"
+    "bytes": 1167660,
+    "sha256": "88546d473c816c8bf0cf05b35ab30e6915c4664a04bbc5f348e4837c3e49e741"
   },
   "tool": {
     "file": "ferramentas/xdelta3.exe",
